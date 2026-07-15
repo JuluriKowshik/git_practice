@@ -1,1 +1,0 @@
-print("apple is a doctor")
